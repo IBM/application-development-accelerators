@@ -4,6 +4,8 @@
 
 Easily and quickly modernize your enterprise Java applications using IBM Application Modernization Accelerator Developer Tools to use a modern Java runtime, the latest enterprise Java APIs, and current Java SE versions.
 
+IBM Application Modernization Accelerator Developer Tools (AMA Dev Tools) simplify and accelerate developer efforts to modernize legacy enterprise Java application code, including WebSphere Application Server traditional applications, to adopt current Java technologies and run on Liberty or Modernized Runtime Extension for Java (MoRE).
+
 ## License
 
 By downloading this extension, you agree to the terms of [IBM Application Modernization Accelerator Developer Tools](https://www.ibm.com/terms/?id=L-PMKJ-4ADC94).

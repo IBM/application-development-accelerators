@@ -19,6 +19,11 @@ Analyze your legacy enterprise Java application and modernize it to use a more l
 
 Identify changes required to upgrade Java code and automatically update the relevant application code. Receive a prescriptive plan that describes the changes that are needed to upgrade your application with a detailed assessment of complexity and required development effort. Use automation to quickly implement code changes.
 
+### **Modernize using AI agents**
+
+Configure AMA Dev Tools to work with your AI agents. Use MCP tools and agent skills to guide and accelerate your application modernization workflow and efforts with AI. Combine deterministic analysis, enterprise context, automation, and expert insights with AI to modernize enterprise applications fast, efficiently, and at reduced risks with developers in charge.
+
+
 ## Quick start
 
 - Install IBM Application Modernization Accelerator Developer Tools

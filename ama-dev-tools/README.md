@@ -2,7 +2,10 @@
 
 ## Overview
 
-Easily and quickly modernize your enterprise Java applications using IBM Application Modernization Accelerator Developer Tools to use a modern Java runtime, the latest enterprise Java APIs, and current Java SE and Java EE / Jakarta EE versions.
+Quickly and easily modernize your enterprise Java applications to run on Liberty, a modern Java runtime, with the latest enterprise Java APIs and current Java SE and Jakarta EE versions.
+
+
+IBM Application Modernization Accelerator Developer Tools (AMA Dev Tools) simplify and accelerate developer efforts to modernize legacy enterprise Java application code, including WebSphere Application Server traditional applications, to adopt current Java technologies and run on Liberty or Modernized Runtime Extension for Java (MoRE).
 
 ## License
 
@@ -18,6 +21,11 @@ Analyze your legacy enterprise Java application and modernize it to use a more l
 ### **Java SE and Java EE / Jakarta EE upgrade**
 
 Identify changes required to upgrade enterprise Java code and automatically update the relevant application code. Receive a prescriptive plan that describes the changes that are needed to upgrade your application with a detailed assessment of complexity and required development effort. Use automation to quickly implement code changes.
+
+### **Modernize using AI agents**
+
+Configure AMA Dev Tools to work with your AI agents. Use MCP tools and agent skills to guide and accelerate your application modernization workflow and efforts with AI. Combine deterministic analysis, enterprise context, automation, and expert insights with AI to modernize enterprise applications fast, efficiently, and at reduced risks with developers in charge.
+
 
 ## Quick start
 
